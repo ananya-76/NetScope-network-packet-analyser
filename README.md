@@ -27,5 +27,5 @@ NetScope is a Python-based network packet analyzer developed using Scapy. It cap
 
 Install the required Python package using:
 
-```bash
+``bash
 python -m pip install -r requirements.txt
